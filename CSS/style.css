@@ -1,0 +1,47 @@
+body {
+  background-color: beige;
+}
+.table-select {
+  border-collapse: collapse;
+  width: 25%;
+}
+.table-select,
+.table-select th,
+.table-select td {
+  border: 5px solid black;
+}
+.table-select th,
+.table-select td {
+  padding: 8px; /* مسافة داخل الخلية */
+  text-align: left; /* محاذاة النص */
+}
+
+/* #card {
+  display: none;
+} */
+
+#loader {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.loader-con {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(128, 128, 128, 0.459);
+}
+
+.list-group-item {
+  background: transparent;
+}
+
+
+img{
+  max-width: 100%;
+}
